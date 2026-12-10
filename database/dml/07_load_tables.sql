@@ -1,2 +1,51 @@
--- Complete this script using the verified Oracle schema.
--- See the root README.md and docs/design/data_dictionary.md before execution.
+-- =====================================================
+-- FILE: 07_load_tables.sql
+-- PURPOSE: Load cleaned data into original tables
+-- =====================================================
+
+-- Load DISTRICT
+INSERT INTO DISTRICT
+SELECT *
+FROM STG_DISTRICT;
+
+-- Load SETTLEMENT
+INSERT INTO SETTLEMENT
+SELECT *
+FROM STG_SETTLEMENT;
+
+-- Load ROAD_STATUS
+INSERT INTO ROAD_STATUS
+SELECT *
+FROM STG_ROAD_STATUS;
+
+-- Load ROAD_TYPE
+INSERT INTO ROAD_TYPE
+SELECT *
+FROM STG_ROAD_TYPE;
+
+-- Load ROAD_SOURCE
+INSERT INTO ROAD_SOURCE
+SELECT *
+FROM STG_ROAD_SOURCE;
+
+-- Load ROAD_SEGMENT
+INSERT INTO ROAD_SEGMENT
+SELECT *
+FROM STG_ROAD_SEGMENT;
+
+-- Save the changes
+COMMIT;
+
+-- Verify the loaded records
+SELECT 'DISTRICT' AS TABLE_NAME, COUNT(*) AS TOTAL_RECORDS
+FROM DISTRICT
+UNION ALL
+SELECT 'SETTLEMENT', COUNT(*) FROM SETTLEMENT
+UNION ALL
+SELECT 'ROAD_STATUS', COUNT(*) FROM ROAD_STATUS
+UNION ALL
+SELECT 'ROAD_TYPE', COUNT(*) FROM ROAD_TYPE
+UNION ALL
+SELECT 'ROAD_SOURCE', COUNT(*) FROM ROAD_SOURCE
+UNION ALL
+SELECT 'ROAD_SEGMENT', COUNT(*) FROM ROAD_SEGMENT;
