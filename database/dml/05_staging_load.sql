@@ -1,8 +1,3 @@
--- =====================================================
--- FILE: 05_staging_load.sql
--- PURPOSE: Create staging tables for raw road data
--- =====================================================
-
 -- DISTRICT staging table
 CREATE TABLE STG_DISTRICT AS
 SELECT *
