@@ -36,21 +36,6 @@ JOIN USER_CONS_COLUMNS pkc
 WHERE fk.CONSTRAINT_TYPE = 'R'
 ORDER BY fk.TABLE_NAME, fk.CONSTRAINT_NAME;
 
--- 4. Expected-failure test examples.
--- Run each statement separately. These assume the supplied RL_USERS schema.
--- Missing required name: expect ORA-01400.
--- INSERT INTO RL_USERS (USERNAME, PASSWORD_HASH, USER_ROLE)
--- VALUES ('TEST_NO_NAME', 'not-a-real-hash', 'ROAD_USER');
-
--- Invalid role: expect ORA-02290 if the role CHECK constraint exists.
--- INSERT INTO RL_USERS (FULL_NAME, USERNAME, PASSWORD_HASH, USER_ROLE)
--- VALUES ('Test User', 'TEST_BAD_ROLE', 'not-a-real-hash', 'INVALID_ROLE');
-
--- Duplicate username: create a unique test username first, then repeat it.
--- Expect ORA-00001 on the second insert.
--- Do not use a real user's username.
-
--- 5. Confirm invalid data does not already exist.
 SELECT USER_ID, USER_ROLE
 FROM RL_USERS
 WHERE USER_ROLE NOT IN ('ADMIN','TRANSPORT_OFFICER','ROAD_USER');
