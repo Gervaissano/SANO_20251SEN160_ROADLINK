@@ -1,8 +1,3 @@
--- =====================================================
--- FILE: 07_load_tables.sql
--- PURPOSE: Load cleaned data into original tables
--- =====================================================
-
 -- Load DISTRICT
 INSERT INTO DISTRICT
 SELECT *
