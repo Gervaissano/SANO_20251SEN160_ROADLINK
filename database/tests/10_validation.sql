@@ -52,8 +52,6 @@ GROUP BY REPORT_STATUS
 ORDER BY REPORT_STATUS;
 
 -- 6. Review records whose decision differs from the current report status.
--- This can be legitimate if a report was reviewed more than once, so inspect
--- the results rather than automatically changing data.
 SELECT r.REPORT_ID, r.REPORT_STATUS, v.DECISION, v.DECIDED_AT
 FROM RL_REPORTS r
 JOIN RL_VERIFICATIONS v ON v.REPORT_ID = r.REPORT_ID
