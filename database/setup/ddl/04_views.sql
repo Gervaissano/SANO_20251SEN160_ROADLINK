@@ -1,0 +1,2 @@
+-- Complete this script using the verified Oracle schema.
+-- See the root README.md and docs/design/data_dictionary.md before execution.
