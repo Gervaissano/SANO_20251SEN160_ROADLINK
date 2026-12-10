@@ -1,2 +1,3 @@
--- Complete this script using the verified Oracle schema.
--- See the root README.md and docs/design/data_dictionary.md before execution.
+SELECT TABLE_NAME
+FROM USER_TABLES
+ORDER BY TABLE_NAME;
