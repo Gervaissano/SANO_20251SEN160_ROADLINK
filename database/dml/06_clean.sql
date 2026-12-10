@@ -39,7 +39,3 @@ FROM STG_ROAD_SEGMENT;
 
 SELECT COUNT(*) AS TOTAL_ROAD_SEGMENT_RECORDS
 FROM STG_ROAD_SEGMENT;
-
--- 7. Check for NULL values in each table.
--- Review the actual columns and identify which fields
--- are required before deciding which records to remove.
