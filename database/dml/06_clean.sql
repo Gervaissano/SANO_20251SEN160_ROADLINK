@@ -1,8 +1,3 @@
--- =====================================================
--- FILE: 06_clean.sql
--- PURPOSE: Check and clean staging data
--- =====================================================
-
 -- 1. Check DISTRICT staging data
 SELECT *
 FROM STG_DISTRICT;
