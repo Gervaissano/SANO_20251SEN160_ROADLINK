@@ -6,8 +6,8 @@
 |---|---|
 | Project Title | ROADLINK |
 | Full Name | Road Disruption Reporting and Transport Coordination System |
-| Student Name | Sano Gervais |
-| Student ID | 20251SEN160 |
+| Student Name | `Sano Gervais` |
+| Student ID | `20251SEN160` |
 | Project Type | Final-Year Software Engineering Project |
 | Development Status | Proposed – Not Yet Started |
 | Application Type | Web-Based System |
