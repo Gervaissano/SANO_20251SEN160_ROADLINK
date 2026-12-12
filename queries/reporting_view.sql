@@ -1,3 +1,9 @@
+--Names: Sano Gervais
+--StudentId: 20251sen160
+--group: c
+--Project_name: Roadlink
+
+
 CREATE OR REPLACE VIEW VW_ROADLINK_REPORTS AS
 SELECT
     R.REPORT_ID,
