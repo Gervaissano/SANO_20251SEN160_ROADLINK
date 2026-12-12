@@ -1,6 +1,7 @@
--- ROADLINK: demonstration queries
--- Run in the ROADLINK schema and correct column names after inspecting USER_TAB_COLUMNS.
--- Always capture the PDB name with the results.
+--Names: Sano Gervais
+--StudentId: 20251sen160
+--group: c
+--Project_name: Roadlink
 
 -- Q0. PDB and schema evidence
 SELECT SYS_CONTEXT('USERENV','DB_NAME') DATABASE_NAME,
