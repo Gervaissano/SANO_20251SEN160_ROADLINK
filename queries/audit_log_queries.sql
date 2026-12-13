@@ -1,0 +1,15 @@
+-- View all audit records
+SELECT *
+FROM RL_AUDIT_LOG
+ORDER BY ACTION_DATE DESC;
+
+-- Count allowed and denied operations
+SELECT RESULT, COUNT(*) AS TOTAL
+FROM RL_AUDIT_LOG
+GROUP BY RESULT;
+
+-- View denied attempts
+SELECT *
+FROM RL_AUDIT_LOG
+WHERE RESULT = 'DENIED'
+ORDER BY ACTION_DATE DESC;
