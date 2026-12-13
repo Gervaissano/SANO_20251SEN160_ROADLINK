@@ -1,0 +1,18 @@
+Trace file D:\CO21\diag\rdbms\xe\xe\trace\xe_ora_12468.trc
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+Build label:    RDBMS_21.3.0.0.0_WINDOWS.X64_210927
+Windows NT Version V10.0  OS Build 19045
+ORACLE_HOME = D:\co21\dbhomeXE
+Node name           : DESKTOP-4SL7NEK
+CPU                 : 4 - type 86642 physical cores
+Process Affinity    : 0x0000000000000000
+Memory (Avail/Total): Ph:1359M/8071M, Ph+PgF:3618M/21308M 
+Instance name: xe
+Redo thread mounted by this instance: 1
+Oracle process number: 0
+Windows thread id: 12468, image: 
+
+
+*** 2026-12-12T13:35:14.286700+02:00 (CDB$ROOT(1))
+2026-12-12 13:35:14.276 : fsd_notify_cb: FsDirect not implemented
