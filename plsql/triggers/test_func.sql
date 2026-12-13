@@ -1,0 +1,8 @@
+SELECT
+    TO_CHAR(SYSDATE, 'DAY') AS TODAY,
+    FN_IS_FORBIDDEN_DAY AS RESULT
+FROM DUAL;
+
+--Expected:
+--- Weekday: RESULT = 1.
+--- Weekend: RESULT = 0.
