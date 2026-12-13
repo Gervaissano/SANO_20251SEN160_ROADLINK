@@ -194,7 +194,7 @@ road-reference entities such as `DISTRICT`, `SETTLEMENT`, `ROAD_STATUS`,
 earlier database-design work. Preserve the approved Phase II ERD and
 extend it only when a genuinely new entity or relationship is required.
 
--   ERD image: [`docs/design/erd.png`](docs/design/erd.png) **\[Add the
+-   ERD image: [`docs/design/erd.png`](docs/design/ROADLINK_ERD.PNG) **\[Add the
     approved ERD file\]**
 -   Data dictionary:
     [`docs/design/data_dictionary.md`](docs/design/data_dictionary.md)
