@@ -1,231 +1,638 @@
-# ROADLINK – Road Disruption Reporting and Transport Coordination System
+# ROADLINK --- Road Disruption Reporting and Transport Coordination System
 
-## 1. Project Information
+> A web-based system for reporting road disruptions, verifying reports,
+> and sharing alternative-route information.
 
-| Item | Description |
-|---|---|
-| Project Title | ROADLINK |
-| Full Name | Road Disruption Reporting and Transport Coordination System |
-| Student Name | `Sano Gervais` |
-| Student ID | `20251SEN160` |
-| Project Type | Final-Year Software Engineering Project |
-| Development Status | Proposed – Not Yet Started |
-| Application Type | Web-Based System |
-| Database | Oracle Database / PL/SQL |
-| AI Integration | Not Included |
+## 1. Project identity
 
-## 2. Project Overview
+  -----------------------------------------------------------------------
+  Item                                Details
+  ----------------------------------- -----------------------------------
+  Project title                       ROADLINK
 
-ROADLINK is a proposed web-based transport management system designed to improve the reporting and sharing of road disruption information.
+  Full title                          Road Disruption Reporting and
+                                      Transport Coordination System
 
-The system will allow drivers and other road users to report problems such as road accidents, flooding, road construction, vehicle breakdowns and blocked roads. Transport officers will be responsible for reviewing submitted reports, verifying information and updating road conditions.
+  Project owner                       Sano Gervais
 
-Other drivers and passengers will be able to view verified road information and available alternative routes.
+  Student ID                          `20251SEN160`
 
-The main purpose of ROADLINK is to improve communication between road users and transport officers, reduce unnecessary travel delays and support better transport coordination.
+  Group                               **c**
 
-## 3. Problem Statement
+  Course                              INSY 8311 --- Database Development
+                                      with PL/SQL
 
-Road users sometimes experience unexpected transport disruptions, including accidents, flooding, road construction and vehicle breakdowns. In some situations, drivers and passengers may not receive information about these problems before reaching the affected locations.
+  Instructor                          Eric Maniraguha
 
-This can result in unnecessary travel delays, additional transport costs, wasted fuel and difficulties in planning journeys.
+  Database                            Oracle Database 21c
 
-ROADLINK proposes a centralized platform where road users can report disruptions and authorized transport officers can verify and share updated road information.
+  PDB / database service              **groupc_20261sen160_sano_roadlink**
 
-## 4. Project Objectives
+  Application                         Web application
 
-### Main Objective
+  Backend                             Node.js and Express
 
-To design and develop a web-based system that enables road users to report transport disruptions and allows authorized officers to verify reports and share updated road information.
+  Oracle connectivity                 `node-oracledb`
 
-### Specific Objectives
+  Front end                           HTML, CSS and browser JavaScript
 
-1. To develop a user registration and login system for drivers, passengers and transport officers.
-2. To provide a platform for reporting road disruptions with their locations and descriptions.
-3. To implement a report verification process that allows transport officers to approve or reject submissions.
-4. To provide updated road conditions and alternative routes to road users.
-5. To design and implement a relational database using Oracle Database.
-6. To apply PL/SQL programming concepts for database operations, validation and report management.
+  AI integration                      Not included
 
-## 5. Data Sources
+  Development status                  In progress
+  -----------------------------------------------------------------------
 
-The project will use public geographic data to support road location identification and map display.
+I am developing ROADLINK as my final-year Software Engineering project.
+The system and documentation are being built and tested against my own
+Oracle database. Features described as planned or pending below should
+not be treated as completed until I have implemented and demonstrated
+them.
 
-### Primary Data Source
+## 2. Project overview
 
-**Rwanda Transport Development Agency (RTDA) – Road Network**
+ROADLINK is intended to give road users a central place to report road
+disruptions and help other users access verified information. Road users
+can submit reports about accidents, flooding, road construction, vehicle
+breakdowns and blocked roads. Authorized transport officers review
+reports and record a verification decision. The system can then display
+verified disruption information and alternative routes.
 
-This geographic data source provides information about Rwanda's road network, including road categories and geographical information.
+The project combines a web interface with Oracle Database and PL/SQL.
+The web application provides the user-facing functions, while database
+constraints, procedures and triggers enforce important business rules.
 
-Link: https://infrastructure.space.gov.rw/server/rest/services/Road_Network/FeatureServer/0
+## 3. Problem statement
 
-### Supporting Data Source
+Road users may not know about accidents, flooding, road construction,
+vehicle breakdowns or blocked roads before reaching an affected
+location. This can cause avoidable delays, extra travel costs and
+difficulty planning journeys. Information may also be scattered across
+different communication channels, making it difficult for users to know
+whether a report is reliable.
 
-**Geofabrik – OpenStreetMap Rwanda Extract**
+I am developing ROADLINK to provide a centralized reporting and
+verification process. Road users submit disruption information,
+authorized officers review it, and the system shares verified reports
+and alternative-route information.
 
-This source provides downloadable OpenStreetMap geographic data for Rwanda. It can be used to support road mapping and location identification.
+## 4. Objectives
 
-Link: https://download.geofabrik.de/africa/rwanda.html
+### Main objective
 
-### Planned System Data
+To develop a web-based system that enables road users to report
+transport disruptions and allows authorized officers to verify reports
+and share updated road information.
 
-In addition to public geographic data, I plan to create sample records for:
+### Specific objectives
 
-- Road disruption reports.
-- Accident and flooding reports.
-- Road construction information.
-- Vehicle breakdown reports.
-- Road status updates.
-- Alternative routes.
-- User and administrator information.
+1.  Provide registration and sign-in for road users and authorized
+    staff.
+2.  Allow road users to submit disruption reports with a category,
+    location and description.
+3.  Allow transport officers to verify or reject submitted reports.
+4.  Display road disruption information and alternative routes.
+5.  Store and manage application data in a relational Oracle database.
+6.  Use PL/SQL procedures, functions, triggers and security controls to
+    enforce database business rules.
+7.  Maintain an audit trail for protected database operations and
+    relevant decisions.
 
-**Note:** The project has not started development. The sample records will be created during implementation and will not be presented as actual reported incidents.
+## 5. Data sources
 
-## 6. Planned Innovation
+### Primary geographic source
 
-The planned innovation of ROADLINK is to combine community-based road disruption reporting with an official verification process.
+**Rwanda Road Network --- Rwanda Spatial Data Infrastructure**
 
-Unlike a simple reporting platform, the proposed system will allow authorized transport officers to review submitted reports, approve or reject them, maintain report history and update road conditions.
+-   Dataset/service: [Road Network Feature
+    Layer](https://infrastructure.space.gov.rw/server/rest/services/Road_Network/FeatureServer/0)
+-   Publisher: Rwanda Spatial Data Infrastructure / relevant public data
+    authority.
+-   Intended use: road-network reference information to support road
+    identification and location-related features.
+-   Licence: **\[Check the dataset item's metadata or publisher terms
+    and record the exact licence here before submission.\]**
+-   Dataset size: **\[Record the downloaded file size and/or feature
+    count for the exact extract used.\]**
 
-It will also provide a centralized way to share verified information and alternative routes with other road users.
+### Supporting geographic source
 
-The system will use conventional software development, database management and predefined business rules. It will not involve Artificial Intelligence (AI).
+**Geofabrik --- OpenStreetMap Rwanda extract**
 
-## 7. Planned Database Tables
+-   Source: [Rwanda OpenStreetMap
+    extract](https://download.geofabrik.de/africa/rwanda.html)
+-   Intended use: supporting road and geographic reference data where
+    appropriate.
+-   Licence: OpenStreetMap data is distributed under the Open Database
+    License (ODbL); review the source's attribution and share-alike
+    requirements before redistributing derived data.
+-   Size used in this project: **\[Record the size of the exact
+    downloaded extract; do not assume the current download size.\]**
 
-The system will use a relational database to organize and manage information.
+### Application-generated data
 
-| Table | Purpose |
-|---|---|
-| USERS | Stores user accounts and personal information. |
-| ROAD_REPORTS | Stores submitted road disruption reports. |
-| LOCATIONS | Stores affected road names and geographical locations. |
-| PROBLEM_CATEGORIES | Stores disruption types such as accidents, flooding and roadworks. |
-| ROAD_STATUS | Stores road condition information and status changes. |
-| ALTERNATIVE_ROUTES | Stores alternative routes provided by transport officers. |
-| NOTIFICATIONS | Stores notifications sent to users. |
-| VERIFICATION_LOG | Stores report verification decisions and officer information. |
+ROADLINK also stores operational records created through the
+application, including user accounts, disruption reports, verification
+decisions, route information and notifications. These are application
+records, not records supplied by the geographic dataset.
 
-### Planned Database Relationships
+See [`data/dataset_card.md`](data/dataset_card.md) for the dataset
+description, source, licence, download details, size, format, quality
+observations and preparation notes. Complete the bracketed fields using
+the exact dataset version used in the project.
 
-- One user can submit multiple road reports.
-- Each road report belongs to a problem category.
-- Each road report is associated with a location.
-- A road report can have multiple verification records or status updates.
-- A road report can have alternative route information.
-- Users can receive multiple notifications.
+## 6. Business process
 
-Primary keys (PK) and foreign keys (FK) will be used to maintain relationships between tables.
+I model the ROADLINK business process using **\[insert the actual
+modelling tool, for example diagrams.net (draw.io)\]**.
 
-## 8. Planned Oracle PL/SQL Features
+The process covers these main activities:
 
-I plan to apply Oracle PL/SQL concepts to manage database operations and enforce system rules.
+1.  A road user signs in and submits a disruption report.
+2.  The system stores the report with a pending status.
+3.  A transport officer reviews the pending report.
+4.  The officer verifies or rejects the report and records comments.
+5.  The system stores the decision and creates a notification for the
+    reporting user.
+6.  Authorized staff can add alternative-route information.
+7.  Users view available verified disruption reports and active
+    alternative routes.
 
-### Procedures
+-   Phase I business-process diagram: **\[Add the published diagram
+    URL\]**
+-   Local diagram: **\[Add the repository path, for example
+    `docs/business_process/roadlink_process.png`\]**
 
-- `REGISTER_USER` – Registers new users.
-- `SUBMIT_ROAD_REPORT` – Saves road disruption reports.
-- `VERIFY_REPORT` – Approves or rejects reports.
-- `UPDATE_ROAD_STATUS` – Updates road conditions.
-- `ADD_ALTERNATIVE_ROUTE` – Saves alternative routes.
+## 7. Database design
 
-### Functions
+The project uses Oracle relational tables. The existing geographic
+road-network dataset is kept separate from the operational tables used
+by the web application.
 
-- `GET_ROAD_STATUS` – Returns the current status of a road report.
-- `COUNT_ACTIVE_REPORTS` – Counts active disruption reports.
-- `GET_REPORT_SUMMARY` – Returns a summary of road reports.
+### Operational tables currently referenced by the application
 
-### Cursors
+  -----------------------------------------------------------------------
+  Table                               Purpose
+  ----------------------------------- -----------------------------------
+  `RL_USERS`                          Stores user accounts, password
+                                      hashes, roles and account status.
 
-- Implicit cursors for checking database operations and affected records.
-- Explicit cursors for retrieving and processing pending road reports.
+  `RL_REPORTS`                        Stores road disruption reports and
+                                      their review status.
 
-### Triggers
+  `RL_VERIFICATIONS`                  Stores officer decisions and
+                                      comments on reports.
 
-- Record road status changes.
-- Create notification records when reports are approved or rejected.
+  `RL_ROUTES`                         Stores alternative-route
+                                      information.
 
-### Packages
+  `RL_NOTIFICATIONS`                  Stores notifications for users.
+  -----------------------------------------------------------------------
 
-- `PKG_ROAD_REPORTS` – Manages road report operations.
-- `PKG_USER_MANAGEMENT` – Manages user accounts and roles.
+The application code also refers to the existing `ROAD_SEGMENT` dataset
+table for read-only inspection. The wider project data model includes
+road-reference entities such as `DISTRICT`, `SETTLEMENT`, `ROAD_STATUS`,
+`ROAD_TYPE`, `ROAD_SOURCE` and `ROAD_SEGMENT`, as established in the
+earlier database-design work. Preserve the approved Phase II ERD and
+extend it only when a genuinely new entity or relationship is required.
 
-### Exception Handling
+-   ERD image: [`docs/design/erd.png`](docs/design/erd.png) **\[Add the
+    approved ERD file\]**
+-   Data dictionary:
+    [`docs/design/data_dictionary.md`](docs/design/data_dictionary.md)
+-   Normalization notes:
+    [`docs/design/normalization.md`](docs/design/normalization.md)
 
-I plan to handle errors such as:
+### Main application relationships
 
-- Report not found.
-- Invalid location.
-- Duplicate report submission.
-- Unauthorized operations.
-- Unexpected database errors.
+-   One user can submit many reports.
+-   Each report is submitted by one user.
+-   A report can have multiple verification records.
+-   Each verification record is associated with the officer who made the
+    decision.
+-   A report can be associated with route information.
+-   A user can receive many notifications.
+-   A notification may refer to a report.
 
-## 9. Planned Project Structure
+Confirm these relationships against the actual foreign-key constraints
+in the Oracle schema and the approved ERD.
 
-The project will initially follow this folder organization. Additional folders and implementation files will be introduced during later development phases.
+## 8. Application roles and functions
 
-```text
-ROADLINK/
-│
-├── docs/
-│   ├── research/
-│   │   └── README.md
-│   │
-│   ├── proposal/
-│   │   └── README.md
-│   │
-│   └── presentation/
-│       └── README.md
-│
-├── data/
-│   └── README.md
-│
-└── README.md
+  -----------------------------------------------------------------------
+  Role                                Main functions
+  ----------------------------------- -----------------------------------
+  Public visitor                      View verified public disruption
+                                      information and active routes.
+
+  Road user                           Register, sign in, submit reports
+                                      and view personal notifications.
+
+  Transport officer                   Review pending reports, verify or
+                                      reject reports, and add alternative
+                                      routes.
+
+  Administrator                       Manage user accounts and inspect
+                                      the existing road dataset, subject
+                                      to assigned permissions.
+  -----------------------------------------------------------------------
+
+The current Node.js application uses Express routes to communicate with
+Oracle. The browser does not connect directly to Oracle.
+
+## 9. PL/SQL, triggers, auditing and security
+
+PL/SQL is used to enforce database-side business rules. The web
+interface must not be treated as a replacement for database enforcement:
+a user who bypasses the browser and attempts a direct database operation
+must still be subject to the Oracle rules.
+
+### Trigger: route-date restriction
+
+The project includes the route-change trigger `TR_CHECK_ROUTE_DATE` on
+`RL_ROUTES`. Its intended purpose is to prevent route changes on dates
+defined as forbidden by the database function `FN_IS_FORBIDDEN_DAY`.
+
+The trigger should call the function using its actual declared
+signature. If the function has no parameters, the call is
+`FN_IS_FORBIDDEN_DAY` (or `FN_IS_FORBIDDEN_DAY()` where accepted by the
+PL/SQL context); if it expects a date argument, pass the appropriate
+date. Verify the function specification and trigger compilation status
+in the project schema.
+
+The intended user-facing error is:
+
+> Employee changes to routes are not allowed today.
+
+The application should display Oracle's clear application error to the
+user. The database trigger remains the authoritative enforcement point.
+
+### Other PL/SQL components
+
+Document the actual names and locations of implemented procedures,
+functions, packages, cursors and analytical queries here:
+
+  -----------------------------------------------------------------------
+  Component               Purpose                 Script location
+  ----------------------- ----------------------- -----------------------
+  Procedures              **\[List implemented    `plsql/procedures/`
+                          procedures and what     
+                          each does\]**           
+
+  Functions               **\[List implemented    `plsql/functions/`
+                          functions and return    
+                          values\]**              
+
+  Packages                **\[List implemented    `plsql/packages/`
+                          packages and their      
+                          public operations\]**   
+
+  Triggers                Enforce database rules  `plsql/triggers/`
+                          and/or record relevant  
+                          changes.                
+
+  Analytics               Queries and             `plsql/analytics/`
+                          window-function         
+                          analysis.               
+
+  Audit queries           Retrieve audit events,  `queries/`
+                          including denied        
+                          attempts where          
+                          configured.             
+  -----------------------------------------------------------------------
+
+### Security controls
+
+-   Passwords are stored as bcrypt hashes, not plain text.
+-   The application uses session-based sign-in.
+-   Role checks protect privileged API endpoints.
+-   SQL statements use bind variables for user-supplied values.
+-   Database triggers enforce rules even when an operation is attempted
+    outside the web interface.
+-   Database users should receive only the privileges required for their
+    responsibilities.
+-   Connection passwords and session secrets are supplied through
+    environment variables and must not be committed to GitHub.
+-   Audit evidence should identify the database user, date/time, table,
+    operation and outcome as required by the Phase VI task.
+
+The audit trigger or audit mechanism must be tested to confirm whether
+it records both permitted and denied attempts. A normal trigger that
+raises an exception may roll back its own audit insert; use an
+appropriate independent audit design (for example, an autonomous
+transaction where justified) if denied attempts must persist. Document
+and test the actual implementation rather than assuming it works.
+
+## 10. Innovation --- live web interface connected to Oracle
+
+My innovation is the ROADLINK web interface, built with Node.js,
+Express, HTML, CSS and browser JavaScript, connected to Oracle Database
+21c through `node-oracledb`.
+
+The interface allows users to interact with operational database records
+without using SQL Developer for routine tasks. It supports account
+access, report submission, report review, route entry, notifications and
+administrator user management according to role permissions.
+
+The application calls the backend API. The backend executes
+parameterized SQL against Oracle. PL/SQL triggers and database
+privileges continue to enforce database rules, so the interface cannot
+legitimately bypass those controls.
+
+-   Innovation documentation:
+    [`innovation/README.md`](innovation/README.md)
+-   Innovation source: **\[Add the actual application source path\]**
+-   Evidence screenshots:
+    [`innovation/screenshots/`](innovation/screenshots/)
+
+For the innovation demonstration, run the application against my own PDB
+and show a live operation, the resulting database record, and a database
+rule being enforced.
+
+## 11. How to install and run
+
+These instructions assume Node.js, the Oracle client requirements for
+the installed `node-oracledb` mode, and access to the project Oracle PDB
+are already available.
+
+### Requirements
+
+-   Node.js (use the version tested for this project).
+-   Oracle Database 21c and the project PDB.
+-   Oracle connectivity configured for `node-oracledb`.
+-   Git.
+-   SQL Developer or another Oracle SQL client for running and checking
+    SQL scripts.
+
+### 11.1 Clone the repository
+
+``` bash
+git clone <your-github-repository-url>
+cd <your-project-folder>
 ```
 
-### Folder Responsibilities
+### 11.2 Install Node.js dependencies
 
-- `docs/research/` – Contains research materials, existing system analysis and references.
-- `docs/proposal/` – Contains the project proposal, problem statement, objectives and planned design.
-- `docs/presentation/` – Contains project presentation materials.
-- `data/` – Contains public geographic datasets and sample data used during development.
-- `README.md` – Provides the main project description and documentation.
+``` bash
+npm install
+```
 
-## 10. Expected Results
+The application uses packages including `express`, `express-session`,
+`bcryptjs`, `oracledb` and `dotenv`. Ensure they are listed in
+`package.json`.
 
-After completing development, I expect ROADLINK to provide:
+### 11.3 Configure environment variables
 
-1. A working user registration and login system.
-2. A road disruption reporting platform.
-3. An administrator and transport officer dashboard.
-4. A report verification and approval process.
-5. Road condition information.
-6. Alternative route management.
-7. Database records and PL/SQL implementation.
-8. Reports showing road disruption information.
+Create a local `.env` file. Do not commit it.
 
-These are expected results, not completed features.
+``` env
+PORT=3000
+NODE_ENV=development
+DB_USER=ROADLINK
+DB_PASSWORD=<your_database_password>
+DB_CONNECT_STRING=localhost:1521/<your_pdb_service_name>
+SESSION_SECRET=<a_long_random_secret>
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=<a_strong_admin_password>
+OFFICER_USERNAME=officer
+OFFICER_PASSWORD=<a_strong_officer_password>
+```
 
-## 11. References
+Use the actual database username and service name configured in your
+environment. The values above are examples/placeholders, not
+credentials.
 
-1. City of Kigali. (n.d.). *Rwanda Urban Mobility Improvement Project (RUMI).* https://www.kigalicity.gov.rw/rwanda-urban-mobility-improvement-rumi-project
+### 11.4 Run database scripts in order
 
-2. Geofabrik GmbH. (n.d.). *Rwanda: OpenStreetMap data.* https://download.geofabrik.de/africa/rwanda.html
+Run the repository's SQL scripts in the order documented below. Update
+this list to match the real filenames in `database/setup/`.
 
-3. Google. (n.d.). *Report traffic incidents in Google Maps.* Google Maps Help. https://support.google.com/maps/answer/9770907
+1.  `database/setup/01_create_pdb.sql` --- create/configure the PDB, if
+    this script is part of the supplied setup and you have the required
+    administrative privileges.
+2.  `database/setup/02_create_tablespaces.sql` --- create the project
+    tablespaces, if required.
+3.  `database/setup/03_create_users_and_grants.sql` --- create the
+    project schema user and grant the minimum required privileges.
+4.  Run the Phase II table, constraint and relationship scripts.
+5.  Run the Phase IV data preparation and loading scripts.
+6.  Run the Phase V procedures, functions, packages and analytical
+    queries.
+7.  Run the Phase VI triggers, audit objects and security/grant scripts.
+8.  Run `database/setup/05_verify.sql` (or the actual verification
+    script) and check that objects are valid.
 
-4. Google. (n.d.). *Report road hazards.* Waze Help. https://support.google.com/waze/answer/13739290
+Do not run a PDB-creation script as the application schema user. Use an
+appropriately privileged Oracle account and follow your institution's
+database setup instructions. If your PDB and schema already exist, do
+not recreate them; run only the scripts needed to install or update the
+project objects.
 
-5. Rwanda Transport Development Agency. (n.d.). *Road Network [Feature Layer].* Rwanda Spatial Data Infrastructure. https://infrastructure.space.gov.rw/server/rest/services/Road_Network/FeatureServer/0
+### 11.5 Start the application
 
-6. World Bank. (2025, June 25). *Transforming Kigali's urban mobility to improve commutes and create jobs.* https://www.worldbank.org/en/news/press-release/2025/06/25/transforming-afe-kigali-urban-mobility-to-improve-commutes-and-create-jobs
+``` bash
+node server.js
+```
 
----
+Open:
 
-## 12. Project Development Commitment
+``` text
+http://localhost:3000
+```
 
-ROADLINK is a proposed final-year project that I intend to develop as part of my software engineering studies. I am committed to putting effort into its research, planning, database design, implementation and testing.
+The application health endpoint is:
 
-My goal is to transform this idea into a functional system that addresses a practical transport challenge in Rwanda while strengthening my software engineering and database development skills.
+``` text
+http://localhost:3000/api/health
+```
 
-**Project Status: PROPOSED – DEVELOPMENT NOT YET STARTED.**
+If Node.js reports `EADDRINUSE` for port 3000, another process is
+already using that port. Stop the earlier ROADLINK process or set a
+different `PORT` in `.env`, then restart the application.
+
+### 11.6 Verify the application
+
+1.  Check `/api/health` and confirm Oracle connectivity.
+2.  Sign in using an account configured for your local environment.
+3.  Submit a test disruption report as a road user.
+4.  Sign in as a transport officer and verify or reject the report.
+5.  Confirm that the decision and notification are stored in Oracle.
+6.  Add an alternative route when the database rule permits it.
+7.  Attempt a route change on a forbidden date and confirm that the
+    Oracle trigger rejects it with a clear message.
+8.  Inspect the audit records and confirm that the expected attempt and
+    outcome are present.
+
+Use test data and a non-production environment for these checks.
+
+## 12. Tests and evidence
+
+Store SQL test scripts and their results in `tests/`. Keep audit queries
+in `queries/` and TKPROF output in `trace/`.
+
+The security demonstration should cover:
+
+-   An `INSERT`, `UPDATE` and `DELETE` on a forbidden weekday or holiday
+    being rejected by the database rule.
+-   An allowed operation on a permitted date.
+-   A denied operation producing a clear message.
+-   The audit log recording the user, date/time, table, operation and
+    result, including denied attempts if the audit design supports this.
+-   A user without the required database privilege being blocked.
+-   A SQL injection attempt failing because application SQL uses bind
+    variables.
+-   The application interface displaying the database error clearly.
+-   TKPROF output for both required traced transactions.
+
+Do not claim a test passed until it has been run against the project's
+own PDB and its evidence has been saved.
+
+## 13. Data pipeline
+
+The ROADLINK data pipeline connects the public road-network source with
+the designed database, application logic and final user-facing
+information.
+
+``` text
+Public road-network data
+(RTDA Road Network / supporting OSM data)
+                 |
+                 v
+       Data quality assessment
+       and dataset documentation
+                 |
+                 v
+     Relational design (UNF to 3NF)
+       ERD and data dictionary
+                 |
+                 v
+       Oracle Database PDB
+     tables, keys and constraints
+                 |
+                 v
+       Cleaning and data loading
+        into road reference tables
+                 |
+                 v
+       PL/SQL business logic
+ procedures, functions, packages,
+       cursors and analysis
+                 |
+                 v
+       Triggers, privileges
+         and audit logging
+                 |
+                 v
+      ROADLINK web application
+      Node.js / Express / browser JS
+                 |
+                 v
+ Reports, verification outcomes,
+ notifications and alternative routes
+```
+
+The diagram above is a text explanation. For the final submission, I
+will create the required visual diagram myself in diagrams.net,
+Lucidchart or Canva and save it as
+[`docs/pipeline/data_pipeline.png`](docs/pipeline/data_pipeline.png).
+
+### Challenges
+
+The main technical areas I have had to address include keeping the
+existing road dataset separate from operational application tables,
+matching the application SQL to the real Oracle table and column
+definitions, configuring the Oracle connection, and ensuring that
+database triggers remain effective when users act through the website.
+Oracle object signatures and privileges also need to match the code that
+calls them.
+
+I address these issues by checking the schema metadata, testing SQL and
+PL/SQL in Oracle, using parameterized backend queries, and testing each
+role and database rule with separate accounts. I record actual errors
+and their fixes in the project documentation rather than presenting
+untested assumptions as completed work.
+
+### Future work
+
+Possible improvements include integrating a map view with the
+road-network dataset, adding more precise geographic coordinates to
+disruption reports, improving route guidance, adding stronger session
+and deployment protections, and expanding audit reporting. These
+improvements would make road information easier to interpret and help
+users make better travel decisions.
+
+## 14. Repository structure
+
+The repository should contain the deliverables from Phases 0 to VII.
+Keep the actual filenames consistent with the scripts in the repository.
+
+``` text
+ROADLINK/
+├── README.md
+├── data/
+│   ├── raw/
+│   └── dataset_card.md
+├── docs/
+│   ├── research/
+│   │   └── research_log.md
+│   ├── proposal/
+│   ├── business_process/
+│   ├── design/
+│   │   ├── normalization.md
+│   │   ├── erd.png
+│   │   └── data_dictionary.md
+│   ├── pipeline/
+│   │   └── data_pipeline.png
+│   ├── presentation/
+│   └── phase6_report.pdf
+├── database/
+│   └── setup/
+├── plsql/
+│   ├── procedures/
+│   ├── functions/
+│   ├── packages/
+│   ├── analytics/
+│   └── triggers/
+├── queries/
+├── tests/
+├── trace/
+├── innovation/
+│   ├── README.md
+│   ├── source/
+│   └── screenshots/
+└── screenshots/
+```
+
+Every SQL script should begin with a comment header containing my name,
+student ID, group and project name. Screenshots should be genuine
+evidence from my own PDB and should clearly show the relevant
+project/database context. Do not commit passwords, session secrets or
+other credentials.
+
+## 15. References
+
+1.  Geofabrik GmbH. (n.d.). *Rwanda: OpenStreetMap data*.
+    https://download.geofabrik.de/africa/rwanda.html
+2.  Google. (n.d.). *Report traffic incidents in Google Maps*. Google
+    Maps Help. https://support.google.com/maps/answer/9770907
+3.  Google. (n.d.). *Report road hazards*. Waze Help.
+    https://support.google.com/waze/answer/13739290
+4.  Rwanda Spatial Data Infrastructure. (n.d.). *Road Network \[Feature
+    Layer\]*.
+    https://infrastructure.space.gov.rw/server/rest/services/Road_Network/FeatureServer/0
+5.  City of Kigali. (n.d.). *Rwanda Urban Mobility Improvement Project
+    (RUMI)*.
+    https://www.kigalicity.gov.rw/rwanda-urban-mobility-improvement-rumi-project
+6.  World Bank. (2025, June 25). *Transforming Kigali's urban mobility
+    to improve commutes and create jobs*.
+    https://www.worldbank.org/en/news/press-release/2025/06/25/transforming-afe-kigali-urban-mobility-to-improve-commutes-and-create-jobs
+
+## 16. Project commitment
+
+I am responsible for researching, designing, implementing, testing and
+documenting ROADLINK. My aim is to develop a practical system that
+addresses road-disruption communication challenges in Rwanda while
+applying the database development and software engineering skills I have
+gained during my studies.
+
+I will continue validating the application against my own Oracle PDB and
+will only mark features as complete when I can demonstrate their
+operation and provide supporting evidence.
