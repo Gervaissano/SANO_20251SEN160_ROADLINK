@@ -1,0 +1,14 @@
+CREATE OR REPLACE TRIGGER TR_CHECK_ROUTE_DATE
+BEFORE INSERT OR UPDATE OR DELETE
+ON RL_ROUTES
+BEGIN
+    IF FN_IS_FORBIDDEN_DAY = 1 THEN
+
+        RAISE_APPLICATION_ERROR(
+            -20001,
+            'Route changes are not allowed on weekdays or public holidays.'
+        );
+
+    END IF;
+END;
+/
